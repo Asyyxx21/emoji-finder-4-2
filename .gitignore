@@ -1,0 +1,20 @@
+# Зависимости
+node_modules/
+
+# Пользовательские файлы и реестр создаются при запуске
+uploads/
+
+# Секреты и локальная конфигурация
+.env
+.env.*
+
+# Логи, тестовые и служебные каталоги
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+coverage/
+.tmp/
+.test-uploads/
+.chrome-profile/
+.chrome-test*/
